@@ -551,7 +551,7 @@
     });
   }
   // ===== GoodTeacher 多音字規則 =====
-  // 讀音表與規則來自 GoodTeacher 拼音字體（2026-11-15 版），檔案是同資料夾的 gt-readings.json。
+  // 讀音表與規則來自 GoodTeacher 拼音字體，檔案是同資料夾的 gt-readings.json（由 game-kit 的 bank/build_gt_json.js 產生，不要手改）。
   // 這樣管理工具、字體、句庫三邊的多音字讀音是同一套。載入失敗時，退回上面的台灣讀音例外表。
   // 下面這幾個詞 GoodTeacher 規則還沒涵蓋，維持上面例外表的讀音（東西 dōng xi、動不動 bu、介詞「為」wèi、當真 dāng zhēn）
   const GT_EXC = new Set(['東西','動不動','為','當真']);
